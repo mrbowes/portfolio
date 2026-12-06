@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Josh Bowes</title>
-  <meta name="description" content="Josh Bowes — technical leader, designer at heart, and dog lover in San Francisco.">
+  <meta name="description" content="Josh Bowes — technical program leader in the San Francisco Bay Area.">
   <meta property="og:title" content="Josh Bowes">
-  <meta property="og:description" content="Technical leader, designer at heart, and dog lover in San Francisco.">
+  <meta property="og:description" content="Technical program leader, designer at heart, and dog lover in the San Francisco Bay Area.">
   <meta property="og:image" content="img/me.jpg">
   <link rel="icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
@@ -63,6 +63,13 @@
     .job h3 a { color: var(--text); text-decoration: none; }
     .job h3 a:hover { color: var(--accent); }
     .job p { margin: 0; color: var(--muted); }
+    .job p.role { color: var(--text); margin-bottom: 6px; }
+    .job ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    .job ul li { margin-bottom: 4px; }
+    .job ul.roles { list-style: none; padding: 0; margin-top: 4px; }
+    .job ul.roles li { margin-bottom: 14px; }
+    .job ul.roles span { color: var(--text); }
+    .job ul.roles em { font-style: normal; font-size: .9rem; color: var(--muted); margin-left: 6px; font-variant-numeric: tabular-nums; }
     @media (max-width: 600px) { .job { grid-template-columns: 1fr; gap: 4px; } }
 
     /* About */
@@ -91,7 +98,7 @@
     </div>
     <div class="wrap">
       <h1>Hi, I'm<br>Josh Bowes.</h1>
-      <p>Technical leader, designer at heart, and dog lover living and working in San Francisco.</p>
+      <p>Technical program leader, designer at heart, and dog lover in the San Francisco Bay Area.</p>
       <nav>
         <a href="#experience">Experience</a>
         <a href="#about">About</a>
@@ -105,38 +112,86 @@
       <h2>Experience</h2>
       <ol class="jobs">
         <li class="job">
+          <div class="years">2025–now</div>
+          <div>
+            <h3><a href="https://www.muonspace.com">Muon Space</a></h3>
+            <p class="role">Principal Software Technical Program Manager</p>
+          </div>
+        </li>
+        <li class="job">
+          <div class="years">2022–2025</div>
+          <div>
+            <h3>EverCharge</h3>
+            <p class="role">Principal Technical Program Manager</p>
+            <p>Led program management, digital compliance and QA.</p>
+            <ul>
+              <li>Delivered COVE, EverCharge’s first consumer home EV charger</li>
+              <li>Delivered the first all-in-one 180kW DC fast-charging system</li>
+              <li>Achieved SOC 2 Type 2 compliance</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="years">2021–2022</div>
+          <div>
+            <h3>Volta Charging</h3>
+            <p class="role">Principal Technical Program Manager</p>
+            <ul>
+              <li>Took the company’s top initiative, moving from a free charging network to paid, from architecture to launch</li>
+              <li>Led the program for Volta’s next-generation DC fast charger across embedded, cloud and hardware</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="years">2019–2021</div>
+          <div>
+            <h3><a href="https://granular.ag">Granular</a></h3>
+            <p class="role">Senior Manager, Technical Program Management</p>
+            <p>Ran technical programs for ag-tech software and built the processes and tooling that made cross-team releases predictable.</p>
+          </div>
+        </li>
+        <li class="job">
           <div class="years">2019</div>
           <div>
-            <h3><a href="https://www.bankofthewest.com">Bank of the West</a></h3>
-            <p>Senior Digital Product Manager for bankofthewest.com.</p>
+            <h3>Bank of the West</h3>
+            <p class="role">VP, Head of Digital Sales – bankofthewest.com</p>
+            <p>Led product management for the public website: KPIs and sales performance, CMS strategy, SEO, and an agile transformation for the product team.</p>
           </div>
         </li>
         <li class="job">
           <div class="years">2012–2019</div>
           <div>
-            <h3><a href="https://www.ally.com">Ally Financial</a></h3>
-            <p>Director of Development for Ally.com, AI/Chatbot Technical Program Manager, Technical Delivery Manager, and Lead JavaScript/UI Developer.</p>
+            <h3><a href="https://www.ally.com">Ally</a></h3>
+            <ul class="roles">
+              <li><span>Director of Program Management, Conversational AI</span> <em>2018–2019</em><br>Launched Ally’s first chatbot on a new multi-channel conversational AI API platform.</li>
+              <li><span>Director of Storefront Development</span> <em>2016–2018</em><br>Led 20 developers behind ally.com: the responsive redesign, the move to Adobe Experience Manager, AA accessibility, and onboarding Ally Invest and Ally Home.</li>
+              <li><span>Technical Delivery Team Manager</span> <em>2016</em><br>Led the shift from waterfall to agile and moved the team onto Jira and Confluence.</li>
+              <li><span>Team Lead, UX Development</span> <em>2012–2016</em><br>Led a team of 13; rebuilt ally.com’s bank pages as fully responsive and shipped a new homepage that cut bounce rate by over 10%.</li>
+            </ul>
           </div>
         </li>
         <li class="job">
           <div class="years">2008–2012</div>
           <div>
-            <h3><a href="https://wavemotiondigital.com/">Wave Motion Digital</a></h3>
-            <p>Senior Web Developer for dozens of non-profit clients, including American Cancer Society Action Network, APCO International, and New Israel Fund.</p>
+            <h3>Sononaco</h3>
+            <p class="role">Senior Developer</p>
+            <p>Full-stack PHP and JavaScript development for high-traffic nonprofit and advocacy sites, including acscan.org and bradycampaign.org.</p>
           </div>
         </li>
         <li class="job">
           <div class="years">2006–2007</div>
           <div>
-            <h3><a href="https://www.vanguard.com">The Vanguard Group</a></h3>
-            <p>UI and Java developer; Technical Business Systems Analyst.</p>
+            <h3><a href="https://www.vanguard.com">Vanguard</a></h3>
+            <p class="role">Systems Analyst and Developer</p>
+            <p>Built tooling for a URL standardization project on Vanguard.com that more than doubled search referrals, plus code-quality analysis across Charlotte retail apps.</p>
           </div>
         </li>
         <li class="job">
-          <div class="years">2005–2006</div>
+          <div class="years">2005</div>
           <div>
             <h3><a href="https://www.ibm.com">IBM</a></h3>
-            <p>Software developer (Eclipse plugin development) and technical writer.</p>
+            <p class="role">Software Developer</p>
+            <p>Built an Eclipse plugin for test reporting, automated tests, and wrote WebSphere documentation.</p>
           </div>
         </li>
       </ol>
@@ -150,7 +205,7 @@
         <img src="img/me.jpg" alt="Josh Bowes" width="180" height="180">
         <div>
           <p>80s kid. Passionate about good design and technology.</p>
-          <p>Studied computer science at NC State and have worked as a professional developer and digital leader since 2004, for both large enterprises and small non-profit organizations.</p>
+          <p>Studied computer science at NC State and started out as a developer, building websites for everyone from IBM and Vanguard to small non-profits. Since then I’ve moved from leading web teams at Ally into program management for products that mix hardware and software, first EV charging and now space.</p>
           <p class="muted">Music lover. Aspiring digital and traditional artist.</p>
         </div>
       </div>
